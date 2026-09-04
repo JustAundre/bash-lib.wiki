@@ -47,7 +47,7 @@ user selections against the available menu items.
 
 The function echoes the user's selection(s) to stdout.
 In single-select mode, returns a single selection.
-In multi-select mode, returns space-separated selection numbers.
+In multi-select mode, returns null-byte delimitated selections.
 
 ## Exit Codes
 
@@ -76,6 +76,6 @@ echo "You selected: ${result}"
 Multi-select mode:
 
 ```bash
-mapfile -t results < <(checklist -mt "Select programming languages:" "Python" "JavaScript" "Go" "Rust" "C++")
+mapfile -td '' results < <(checklist -mt "Select programming languages:" "Python" "JavaScript" "Go" "Rust" "C++")
 echo "You selected: ${results[@]}"
 ```

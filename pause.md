@@ -55,7 +55,7 @@ pause
 log i "Proceeding execution of script..."
 ```
 
-Pause in a loop with step-by-step execution (/w non-default length):
+Pause in a loop with step-by-step execution (w/ non-default length):
 
 ```bash
 for file in /data/*; do

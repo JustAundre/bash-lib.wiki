@@ -1,12 +1,13 @@
-# Checklist
+# Cl-legacy
 
-**checklist** - interactive single or multi-select prompt interface
+**cl-legacy** - interactive single or multi-select prompt interface
 
 ## Description
 
-**checklist** is a shell function designed to present users with an interactive menu
+**cl-legacy** is a shell function designed to present users with an interactive menu
 of selectable items. It supports both single-select and multi-select modes,
-allowing users to choose one or multiple options from a numbered list.
+allowing users to choose one or multiple options from
+a numbered list **by typing space-delimited numbers**.
 
 The function displays a clean, organized menu and accepts user input,
 returning validated selections to the calling script.
@@ -47,7 +48,7 @@ user selections against the available menu items.
 
 The function echoes the user's selection(s) to stdout.
 In single-select mode, returns a single selection.
-In multi-select mode, returns null-byte delimitated selections.
+In multi-select mode, returns null-byte delimited selections.
 
 ## Exit Codes
 
@@ -57,10 +58,9 @@ In multi-select mode, returns null-byte delimitated selections.
 ## Environment Variables
 
 * `ui`
-	Optional file descriptor for directing UI output to stderr.
-	If not set, the function creates one automatically.
+	File descriptor for directing UI output to the terminal.
 
-* `preprompt_msg`
+* `PS3`
 	Optional message displayed before the menu title.
 	Useful for displaying context or previous prompts.
 
@@ -69,13 +69,13 @@ In multi-select mode, returns null-byte delimitated selections.
 Single-select mode:
 
 ```bash
-result="$(checklist -t "Choose your favorite color:" "Red" "Green" "Blue" "Yellow")"
+result="$(cl-new -t "Choose your favorite color:" "Red" "Green" "Blue" "Yellow")"
 echo "You selected: ${result}"
 ```
 
 Multi-select mode:
 
 ```bash
-mapfile -td '' results < <(checklist -mt "Select programming languages:" "Python" "JavaScript" "Go" "Rust" "C++")
+mapfile -td '' results < <(cl-new -mt "Select programming languages:" "Python" "JavaScript" "Go" "Rust" "C++")
 echo "You selected: ${results[@]}"
 ```

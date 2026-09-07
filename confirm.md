@@ -45,7 +45,7 @@ A prompt is displayed to stderr.
 
 ## Environment Variables
 
-* `preprompt_msg`
+* `PS3`
 	Optional message displayed before the confirmation prompt.
 	Useful for providing context or displaying previous information.
 

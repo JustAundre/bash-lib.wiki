@@ -19,9 +19,6 @@ allowing generated output to be safely redirected or piped.
 Invalid responses trigger a screen clear and re-prompt,
 providing a clean user experience.
 
-The function uses `read -re` to support line editing with backspace
-and other standard terminal editing features.
-
 ## Synopsis
 
 `confirm` *PROMPT_TEXT*

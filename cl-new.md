@@ -18,12 +18,9 @@ If a custom title is not specified, the function uses a default prompt.
 All user interface prompts and debug log messages are directed to stderr,
 allowing any generated output to stdout to be safely redirected or piped.
 
-The function uses bash's `getopt` for robust argument parsing and validates
-user selections against the available menu items.
-
 ## Synopsis
 
-`checklist` [ **-m** | **--multi** ] [ **-t** *TITLE* | **--title** *TITLE* ] *ITEM* [ *ITEM* ... ]
+PS2='*TITLE*' `cl-new` [ **-m** | **--multi** ] [ **-o** | **--optional** ] *ITEM* [ *ITEM* ... ]
 
 ## Options
 
@@ -75,6 +72,6 @@ echo "You selected: ${result}"
 Multi-select mode:
 
 ```bash
-mapfile -td '' results < <(cl-new -mt "Select programming languages:" "Python" "JavaScript" "Go" "Rust" "C++")
-echo "You selected: ${results[@]}"
+mapfile -td '' results < <(PS2='Select programming languages:' cl-new -m "Python" "JavaScript" "Go" "Rust" "C++")
+echo "You selected: ${results[*]}"
 ```

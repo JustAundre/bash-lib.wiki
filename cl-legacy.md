@@ -19,12 +19,9 @@ If a custom title is not specified, the function uses a default prompt.
 All user interface prompts and debug log messages are directed to stderr,
 allowing any generated output to stdout to be safely redirected or piped.
 
-The function uses bash's `getopt` for robust argument parsing and validates
-user selections against the available menu items.
-
 ## Synopsis
 
-`checklist` [ **-m** | **--multi** ] [ **-t** *TITLE* | **--title** *TITLE* ] *ITEM* [ *ITEM* ... ]
+PS2='*TITLE*' `cl-legacy` [ **-m** | **--multi** ] [ **-o** | **--optional** ] *ITEM* [ *ITEM* ... ]
 
 ## Options
 

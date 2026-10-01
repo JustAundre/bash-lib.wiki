@@ -39,7 +39,7 @@ Prepend the below @ the top of your script(s) to source all the functions:
 ```bash
 [[ -d "../lib/" ]] || exit 1
 for function in ../lib/*; do
-	. "${function}"
+	source "${function}"
 done
 ```
 

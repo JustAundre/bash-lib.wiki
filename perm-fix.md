@@ -1,10 +1,10 @@
 # Perm Fix
 
-**perm_fix** - file permission and ownership modification utility
+**perm-fix** - file permission and ownership modification utility
 
 ## Description
 
-**perm_fix** is a shell function that modifies file and directory permissions and ownership
+**perm-fix** is a shell function that modifies file and directory permissions and ownership
 in a controlled, validated manner. It accepts multiple paths and applies specified changes
 while validating all parameters before execution.
 
@@ -30,7 +30,7 @@ Changes are logged with before/after stat output for audit trails.
 
 ## Synopsis
 
-`perm_fix` [ **-m** *MODE* ] [ **-o** *OWNER* ] [ **-g** *GROUP* ] [ **-f** ] *PATH* [ *PATH* ... ]
+`perm-fix` [ **-m** *MODE* ] [ **-o** *OWNER* ] [ **-g** *GROUP* ] [ **-f** ] *PATH* [ *PATH* ... ]
 
 ## Options
 
@@ -76,12 +76,12 @@ Changes are logged with before/after permission/ownership state.
 ## Environment
 
 * `log`
-	Required function for logging. Must be sourced before calling `perm_fix`.
+	Required function for logging. Must be sourced before calling `perm-fix`.
 
 ## Demonstration
 
 Set permissions (`-m`) & ownership (`-o`, `-g`) on a node and enabling the processing of symlinks (`-f`). 
 
 ```bash
-perm_fix -o root -g root -m 000 /etc/shadow
+perm-fix -o root -g root -m 000 /etc/shadow
 ```

@@ -1,14 +1,12 @@
 # Checklist
 
-**cl-legacy** - plaintext single and multi-selection prompt interface
 **cl-new** - interactive single and multi-selection prompt interface
 
 ## Description
 
-**cl-legacy** and **cl-new** are shell functions for presenting a menu of selectable items.
-They both support single and multi-select mode,
-allowing users to choose one or multiple options from a list using
-**plaintext numeric input** and **arrow keys/spacebar/enter** respectively.
+**cl-new** is a shell function for presenting a menu of selectable items.
+It support single and multi-select mode,
+allowing users to choose one or multiple options from a list using **arrow keys/spacebar/enter**.
 
 The function displays a clean, organized menu and accepts user input,
 returning validated selections to the calling script.
@@ -22,7 +20,6 @@ allowing any generated output to stdout to be safely redirected or piped.
 
 ## Synopsis
 
-PS2='*TITLE*' `cl-legacy` [ **-m** | **--multi** ] [ **-o** | **--optional** ] *ITEM* [ *ITEM* ... ]
 PS2='*TITLE*' `cl-new` [ **-m** | **--multi** ] [ **-o** | **--optional** ] *ITEM* [ *ITEM* ... ]
 
 ## Options

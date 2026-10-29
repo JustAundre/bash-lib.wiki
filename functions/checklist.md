@@ -40,7 +40,7 @@ PS2='*TITLE*' `cl-new` [ **-m** | **--multi** ] [ **-o** | **--optional** ] *ITE
 
 The function echoes the user's selection(s) to stdout.
 In single-select mode, returns a single selection.
-In multi-select mode, returns null-byte delimited selections.
+In multi-select mode, returns NUL-delimited selections.
 
 ## Exit Codes
 

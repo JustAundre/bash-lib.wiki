@@ -65,6 +65,6 @@ echo "You selected: ${result}"
 Multi-select mode:
 
 ```bash
-mapfile -td '' results < <(PS2='Select programming languages:' cl-new -m "Python" "JavaScript" "Go" "Rust" "C++")
+mapfile -t -d '' results < <(PS2='Select programming languages:' cl-new -m "Python" "JavaScript" "Go" "Rust" "C++")
 echo "You selected: ${results[*]}"
 ```

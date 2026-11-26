@@ -54,5 +54,5 @@ done
 
 When executing a script/command (including inside a script),
 a PID needs to be allocated and a process needs to be spun up.
-Generally, this doesn't have a noticable impact.
-However, it becomes very, *very* noticable over a few dozen iterations or more.
+Generally, this doesn't have a noticable impact; however,
+This becomes *very* noticable beyond a few dozen iterations.

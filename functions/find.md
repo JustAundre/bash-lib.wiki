@@ -17,15 +17,16 @@ preserving full compatibility with standard find syntax and options.
 
 ## Notes
 
-The `-xephem` flag expands to exclude the following directories:
-* `/tmp` and `/tmp/*`
-* `/run` and `/run/*`
-* `/dev` and `/dev/*`
-* `/proc` and `/proc/*`
-* `/sys` and `/sys/*`
-* `/var/run` and `/var/run/*`
-* `/var/lock` and `/var/lock/*`
-* `/var/tmp` and `/var/tmp/*`
+The `-xephem` flag expands to exclude the following directories:\
+
+- `/tmp` and `/tmp/*`
+- `/run` and `/run/*`
+- `/dev` and `/dev/*`
+- `/proc` and `/proc/*`
+- `/sys` and `/sys/*`
+- `/var/run` and `/var/run/*`
+- `/var/lock` and `/var/lock/*`
+- `/var/tmp` and `/var/tmp/*`
 
 All other arguments are passed through to the standard `find` command unchanged,
 maintaining full access to find's complete option set.
@@ -36,10 +37,10 @@ maintaining full access to find's complete option set.
 
 ## Options
 
-* **-xephem**
-	Exclude ephemeral system directories from the search.
-	Useful for searching user-owned files without traversing system areas.
-	This is a custom option; all other options are standard `find` options.
+- **-xephem**
+  Exclude ephemeral system directories from the search.
+  Useful for searching user-owned files without traversing system areas.
+  This is a custom option; all other options are standard `find` options.
 
 ## Arguments
 
@@ -52,8 +53,8 @@ Standard `find` output. All results are sent to stdout.
 
 ## Exit Codes
 
-* **0** — Successful execution.
-* Non-zero — Error from the underlying `find` command.
+- **0** — Successful execution.
+- Non-zero — Error from the underlying `find` command.
 
 ## Demonstration
 

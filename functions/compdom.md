@@ -16,10 +16,10 @@ that a given URL belongs to an official or authorized domain.
 
 The function normalizes URLs by stripping common components:
 
-* Protocol schemes (`http://`, `https://`, `ftp://`, etc.)
-* Port numbers (`:8080`, `:443`, etc.)
-* Path segments and query strings
-* `www.` sub-domain prefix
+- Protocol schemes (`http://`, `https://`, `ftp://`, etc.)
+- Port numbers (`:8080`, `:443`, etc.)
+- Path segments and query strings
+- `www.` sub-domain prefix
 
 Matching is performed right-to-left, meaning `api.example.com` will match
 `example.com`, but `example.com` will not match `api.example.com`.
@@ -30,15 +30,15 @@ Matching is performed right-to-left, meaning `api.example.com` will match
 
 ## Arguments
 
-* *OFFICIAL_URL*
-	The official or reference domain to match against.
-	Accepts full URLs or domain names.
-	Example: `https://example.com/path`
+- *OFFICIAL_URL*
+  The official or reference domain to match against.
+  Accepts full URLs or domain names.
+  Example: `https://example.com/path`
 
-* *COMPARISON_URL*
-	The URL to validate against the official domain.
-	Accepts full URLs or domain names.
-	Example: `https://subdomain.example.com`
+- *COMPARISON_URL*
+  The URL to validate against the official domain.
+  Accepts full URLs or domain names.
+  Example: `https://subdomain.example.com`
 
 ## Output
 
@@ -46,8 +46,8 @@ No output is generated. The function communicates via exit code.
 
 ## Exit Codes
 
-* **0** — The comparison URL domain matches or belongs to the official URL domain.
-* **1** — The domains do not match or the comparison fails.
+- **0** — The comparison URL domain matches or belongs to the official URL domain.
+- **1** — The domains do not match or the comparison fails.
 
 ## Demonstration
 

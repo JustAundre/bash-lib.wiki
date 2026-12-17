@@ -16,15 +16,15 @@ Messages are properly formatted with type prefixes and ANSI color codes.
 
 All user interface prompts and debug log messages are directed appropriately:
 
-* Info messages (`i`) → stdout
-* Warning messages (`w`) → stderr
-* Error messages (`e`) → stderr
+- Info messages (`i`) → stdout
+- Warning messages (`w`) → stderr
+- Error messages (`e`) → stderr
 
 The function uses ANSI color codes for terminal highlighting:
 
-* Info (i) — Blue background
-* Warning (w) — Yellow background
-* Error (e) — Red background
+- Info (i) — Blue background
+- Warning (w) — Yellow background
+- Error (e) — Red background
 
 Input can be provided either as command arguments or via stdin,
 making the function compatible with piped input.
@@ -35,27 +35,28 @@ making the function compatible with piped input.
 
 ## Arguments
 
-* *TYPE*
-	The logging level/type. Accepts single character values:
-	* `i` — Info message (informational, blue-highlighted)
-	* `w` — Warning message (warning, yellow-highlighted)
-	* `e` — Error message (error, red-highlighted)
+- *TYPE*
+  The logging level/type. Accepts single character values:
+  - `i` — Info message (informational, blue-highlighted)
+  - `w` — Warning message (warning, yellow-highlighted)
+  - `e` — Error message (error, red-highlighted)
 
-* *MESSAGE*
-	Message text to log. Optional if reading from stdin.
-	Can be multiple space-separated words or a single quoted string.
+- *MESSAGE*
+  Message text to log. Optional if reading from stdin.
+  Can be multiple space-separated words or a single quoted string.
 
 ## Output
 
 Formatted log messages with prefixes and ANSI color codes.
-* Info and warning messages include reset codes for color termination
-* Output is directed to stdout (info) or stderr (warnings, errors)
+
+- Info and warning messages include reset codes for color termination
+- Output is directed to stdout (info) or stderr (warnings, errors)
 
 ## Exit Codes
 
-* **0** — Successful execution.
-* **2** — Missing message argument (no input provided).
-* **3** — Invalid log type specified (must be i, w, or e).
+- **0** — Successful execution.
+- **2** — Missing message argument (no input provided).
+- **3** — Invalid log type specified (must be i, w, or e).
 
 ## Environment Variables
 

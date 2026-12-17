@@ -25,10 +25,10 @@ providing a clean user experience.
 
 ## Arguments
 
-* *PROMPT_TEXT*
-	The question or prompt to display to the user.
-	Accepts any string value.
-	Example: `"Do you want to delete this file"`
+- *PROMPT_TEXT*
+  The question or prompt to display to the user.
+  Accepts any string value.
+  Example: `"Do you want to delete this file"`
 
 ## Output
 
@@ -37,14 +37,14 @@ A prompt is displayed to stderr.
 
 ## Exit Codes
 
-* **0** — User confirmed with 'y' or 'Y'.
-* **1** — User declined with 'n' or 'N'.
+- **0** — User confirmed with 'y' or 'Y'.
+- **1** — User declined with 'n' or 'N'.
 
 ## Environment Variables
 
-* `PS3`
-	Optional message displayed before the confirmation prompt.
-	Useful for providing context or displaying previous information.
+- `PS3`
+  Optional message displayed before the confirmation prompt.
+  Useful for providing context or displaying previous information.
 
 ## Demonstration
 

@@ -27,40 +27,40 @@ Non-existent configuration files can be automatically created with the `-p` flag
 
 ## Synopsis
 
-`reconfig` [ **-d** *DELIMITER* ] [ **-x** *EXCEPTION* ] [ **-p** ] *KEY* *VALUE* *FILEPATH*
+`reconfig [-d delim] [-x replace|append|abort] [-p] key value file`
 
 ## Options
 
-* **-d** *DELIMITER*
-	Character or string used to separate keys from values in the configuration file.
-	Accepts any string value.
-	Default is a space character.
+- **-d** *DELIMITER*
+  Character or string used to separate keys from values in the configuration file.
+  Accepts any string value.
+  Default is a space character.
 
-* **-x** *EXCEPTION*
-	Action to take when a duplicate key is detected in the configuration file.
-	Accepts one of:
-	* `replace` — Replace the existing entry with the new value.
-	* `append` — Add a new entry without removing the old one.
-	* `abort` — Stop execution and return an error (default).
+- **-x** *EXCEPTION*
+  Action to take when a duplicate key is detected in the configuration file.
+  Accepts one of:
+  - `replace` — Replace the existing entry with the new value.
+  - `append` — Add a new entry without removing the old one.
+  - `abort` — Stop execution and return an error (default).
 
-* **-p**
-	Create the configuration file and parent directories if they do not exist.
-	Without this flag, non-existent files trigger an error.
-	Optional flag; default is to require existing files.
+- **-p**
+  Create the configuration file and parent directories if they do not exist.
+  Without this flag, non-existent files trigger an error.
+  Optional flag; default is to require existing files.
 
 ## Arguments
 
-* *KEY*
-	Configuration key to set. Accepts any string value.
-	Used as the unique identifier for duplicate detection.
+- *KEY*
+  Configuration key to set. Accepts any string value.
+  Used as the unique identifier for duplicate detection.
 
-* *VALUE*
-	Value to assign to the key. Accepts any string value.
-	Can be empty.
+- *VALUE*
+  Value to assign to the key. Accepts any string value.
+  Can be empty.
 
-* *FILEPATH*
-	Path to the configuration file to modify.
-	Must exist or `-p` flag must be specified.
+- *FILEPATH*
+  Path to the configuration file to modify.
+  Must exist or `-p` flag must be specified.
 
 ## Output
 
@@ -69,10 +69,10 @@ Error messages are logged via the `log` function to stderr.
 
 ## Exit Codes
 
-* **0** — Successful execution (entry added, replaced, or appended).
-* **1** — Invalid exception mode specified or other parameter error.
-* **2** — Duplicate key found and exception mode is 'abort'.
-* **3** — Configuration file does not exist and `-p` flag not specified.
+- **0** — Successful execution (entry added, replaced, or appended).
+- **1** — Invalid exception mode specified or other parameter error.
+- **2** — Duplicate key found and exception mode is 'abort'.
+- **3** — Configuration file does not exist and `-p` flag not specified.
 
 ## Demonstration
 

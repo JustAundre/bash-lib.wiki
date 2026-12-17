@@ -24,17 +24,17 @@ PS2='*TITLE*' `cl-new` [ **-m** | **--multi** ] [ **-o** | **--optional** ] *ITE
 
 ## Options
 
-* **-m**, **--multi**
-	Enable multi-select mode. Users can select multiple items by entering space-separated numbers.
+- **-m**, **--multi**
+  Enable multi-select mode. Users can select multiple items by entering space-separated numbers.
 
-* **-o**, **--optional**
-	Permits submitting without having at least 1 entry selected.
+- **-o**, **--optional**
+  Permits submitting without having at least 1 entry selected.
 
 ## Arguments
 
-* *ITEM*
-	Individual menu items to display. Each item becomes a numbered option.
-	Accepts any string value.
+- *ITEM*
+  Individual menu items to display. Each item becomes a numbered option.
+  Accepts any string value.
 
 ## Output
 
@@ -44,14 +44,14 @@ In multi-select mode, returns NUL-delimited selections.
 
 ## Exit Codes
 
-* **0** — Successful execution and valid selection provided.
-* **1** — Invalid selection provided or no items supplied.
+- **0** — Successful execution and valid selection provided.
+- **1** — Invalid selection provided or no items supplied.
 
 ## Environment Variables
 
-* `PS2`
-	Custom title text displayed above the menu items.
-	Default is a generic selection prompt.
+- `PS2`
+  Custom title text displayed above the menu items.
+  Default is a generic selection prompt.
 
 ## Demonstration
 

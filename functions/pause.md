@@ -26,10 +26,10 @@ making it convenient for both manual and automated execution contexts.
 
 ## Arguments
 
-* *SECONDS*
-	Timeout duration in seconds before auto-resuming.
-	Accepts positive integer values.
-	Default is `10` seconds.
+- *SECONDS*
+  Timeout duration in seconds before auto-resuming.
+  Accepts positive integer values.
+  Default is `10` seconds.
 
 ## Output
 
@@ -38,12 +38,12 @@ Logs a resume message using the `log` function.
 
 ## Exit Codes
 
-* **0** — Successful execution (user input or timeout reached).
+- **0** — Successful execution (user input or timeout reached).
 
 ## Environment
 
-* `log`
-	Required function for logging. Must be sourced before calling `pause`.
+- `log`
+  Required function for logging. Must be sourced before calling `pause`.
 
 ## Demonstration
 
